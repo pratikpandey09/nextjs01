@@ -2,10 +2,11 @@
 import { cn } from "@/lib/utils";
 import { motion, MotionValue } from "motion/react";
 import React from "react";
+import { Transition } from "framer-motion";
 
-const transition = {
-  duration: 0,
-  ease: "linear",
+const transition: Transition = {
+  duration: 0.8,
+  ease: "easeInOut",
 };
 
 export const GoogleGeminiEffect = ({
